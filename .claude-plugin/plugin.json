@@ -1,0 +1,13 @@
+{
+  "name": "tiktok-crew",
+  "version": "1.0.0",
+  "description": "Eight Claude skills that work like a TikTok team: brand voice, viral breakdowns, weekly plans, scored hooks, scripts, replies, profile and audits. Arabic, English and French.",
+  "author": {
+    "name": "Ammar El Maghevry",
+    "url": "https://github.com/Ammar-El-Maghevry"
+  },
+  "homepage": "https://github.com/Ammar-El-Maghevry/tiktok-crew",
+  "repository": "https://github.com/Ammar-El-Maghevry/tiktok-crew",
+  "license": "MIT",
+  "keywords": ["tiktok", "claude-code", "skills", "content-creation", "arabic"]
+}
