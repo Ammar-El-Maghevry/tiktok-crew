@@ -1,0 +1,22 @@
+[
+  {"id": "result-first", "family": "proof", "en": "This took me [time], and here is the result.", "ar": "هذه النتيجة بعد [مدة]، وهكذا وصلت إليها."},
+  {"id": "before-after", "family": "proof", "en": "Same [thing], one change.", "ar": "نفس [الشيء]، وتغيير واحد فقط."},
+  {"id": "live-test", "family": "proof", "en": "I am testing [claim] in front of you.", "ar": "سأختبر [الادعاء] أمامكم الآن."},
+  {"id": "receipt", "family": "proof", "en": "Here is what [amount] really gets you.", "ar": "هذا ما تشتريه فعلًا بـ[مبلغ]."},
+  {"id": "common-mistake", "family": "warning", "en": "You are probably doing [task] in the wrong order.", "ar": "أغلب الناس يخطئون في ترتيب [المهمة]."},
+  {"id": "before-you-buy", "family": "warning", "en": "Check this before you buy [product].", "ar": "قبل أن تشتري [المنتج]، انظر إلى هذا."},
+  {"id": "stop-doing", "family": "warning", "en": "Stop [habit] if you want [outcome].", "ar": "توقف عن [العادة] إذا أردت [النتيجة]."},
+  {"id": "hidden-cost", "family": "warning", "en": "Nobody tells you what [choice] costs later.", "ar": "[الاختيار] رخيص اليوم، لكن انظر ماذا يكلفك لاحقًا."},
+  {"id": "call-out", "family": "audience", "en": "If you [specific situation], this is for you.", "ar": "إذا كنت [حالة محددة]، فهذا لك."},
+  {"id": "local", "family": "audience", "en": "Only people from [place] will get this.", "ar": "لن يفهم هذا إلا أهل [المكان]."},
+  {"id": "comment-reply", "family": "audience", "en": "You asked: [real comment].", "ar": "سألتم: [تعليق حقيقي]."},
+  {"id": "beginner", "family": "audience", "en": "Your first [thing]? Start here.", "ar": "أول [شيء] لك؟ ابدأ من هنا."},
+  {"id": "odd-scene", "family": "curiosity", "en": "There is a reason I put [object] in [place].", "ar": "هناك سبب لوضعي [الغرض] في [المكان]."},
+  {"id": "versus", "family": "curiosity", "en": "[A] or [B]? I tried both.", "ar": "[أ] أم [ب]؟ جربت الاثنين."},
+  {"id": "ranking", "family": "curiosity", "en": "I ranked [number] [things]. The winner is the cheapest.", "ar": "رتبت [عدد] من [الأشياء]، والفائز ليس الأغلى."},
+  {"id": "guess", "family": "curiosity", "en": "Guess the price of [item] before I say it.", "ar": "خمّن سعر [الشيء] قبل أن أقوله."},
+  {"id": "confession", "family": "story", "en": "I lost [real cost] because of [mistake].", "ar": "خسرت [خسارة حقيقية] بسبب [خطأ]."},
+  {"id": "customer-moment", "family": "story", "en": "A customer asked me for [unusual request].", "ar": "زبون طلب مني [طلب غريب وحقيقي]."},
+  {"id": "day-one", "family": "story", "en": "Day [number] of [challenge].", "ar": "اليوم [رقم] من [التحدي]."},
+  {"id": "disagree", "family": "opinion", "en": "I disagree with [common advice]. Here is why.", "ar": "لا أتفق مع [نصيحة شائعة]، والسبب بسيط."}
+]
