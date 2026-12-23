@@ -1,0 +1,14 @@
+{
+  "name": "tiktok-crew",
+  "owner": {
+    "name": "Ammar El Maghevry",
+    "url": "https://github.com/Ammar-El-Maghevry"
+  },
+  "plugins": [
+    {
+      "name": "tiktok-crew",
+      "source": "./",
+      "description": "Eight Claude skills that work like a TikTok team, in Arabic, English and French."
+    }
+  ]
+}
