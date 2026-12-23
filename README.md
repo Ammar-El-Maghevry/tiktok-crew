@@ -7,6 +7,10 @@
 
 <p align="center"><b>English</b> · <a href="README.ar.md">العربية</a></p>
 
+**See it in 35 seconds** (sound on):
+
+https://github.com/user-attachments/assets/b2dbe678-5732-412a-a333-39ead2463429
+
 **TikTok Crew gives Claude eight TikTok jobs: strategist, scriptwriter, editor, community manager and more.** It learns how you talk, plans a week you can actually film, writes scripts with three scored hooks, and reviews your results.
 
 It works in Arabic, English and French, dialects included.
@@ -87,5 +91,7 @@ If the crew saves you an evening of scripting, a star helps other creators find 
 ## Credits
 
 The idea of a skill pack for one platform was inspired by [instagram-agent-skill](https://github.com/Jakeschincariol/instagram-agent-skill). The skills, formulas and code here were written from scratch, with Claude.
+
+The video was made with code by Claude. Its narrator is a synthetic voice from [Kokoro](https://github.com/thewh1teagle/kokoro-onnx), and the chart uses sample data.
 
 [MIT](LICENSE) © Ammar El Maghevry. This is an independent project, not affiliated with TikTok or Anthropic.
